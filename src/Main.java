@@ -1,13 +1,21 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-  //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-  // to see how IntelliJ IDEA suggests fixing it.
-  IO.println(String.format("Hello and welcome!"));
+public class Main {
+    public static void main(String[] args) {
+        Cat cat1 = new Cat("Мурзик");
+        Cat cat2 = new Cat("Барсик");
+        Dog dog1 = new Dog("Бобик");
+        Dog dog2 = new Dog("Шарик");
 
-  for (int i = 1; i <= 5; i++) {
-    //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-    // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-    IO.println("i = " + i);
-  }
+        cat1.run(150);
+        cat1.swim(5);
+
+        cat2.run(250);
+        dog1.run(400);
+        dog1.swim(8);
+        dog2.run(600);
+        dog2.swim(15);
+
+        System.out.println("\nВсего животных: " + Animal.getAnimalCount());
+        System.out.println("Котов: " + Cat.getCatCount());
+        System.out.println("Собак: " + Dog.getDogCount());
+    }
 }
